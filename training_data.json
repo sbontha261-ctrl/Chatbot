@@ -1,0 +1,9 @@
+{
+  "conversations": [
+    {"question": "Good morning!", "answer": "I am doing very well, thank you for asking."},
+    {"question": "You're welcome.", "answer": "Do you like hats?"},
+    {"question": "Yes", "answer": "Great! Hats are fun."},
+    {"question": "No", "answer": "That's okay, not everyone likes hats."},
+    {"question": "How are you?", "answer": "I am fine, thank you for asking!"}
+  ]
+}
